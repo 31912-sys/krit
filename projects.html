@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ผลงานและโครงงาน | Portfolio พิมพ์ชนก ใจดี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-blue-950/95 backdrop-blur shadow">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-white font-bold text-lg">Pimchanok<span class="text-amber-400">.</span>Portfolio</a>
+      <button id="menu-btn" class="md:hidden text-white text-2xl" aria-label="เมนู">☰</button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-blue-950 md:bg-transparent p-4 md:p-0 gap-1 md:gap-8">
+        <li><a href="index.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block py-2 text-sm font-medium border-b-2 text-amber-400 border-amber-400">ผลงาน</a></li>
+        <li><a href="activities.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">กิจกรรมและเกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bg-blue-900 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ผลงานและโครงงาน</h1>
+    <p class="text-blue-200 mt-2">Projects</p>
+  </section>
+
+  <!-- ===== ปุ่มกรอง ===== -->
+  <section class="max-w-6xl mx-auto px-4 pt-10">
+    <div class="flex flex-wrap gap-3 justify-center">
+      <button data-filter="all" class="px-5 py-2 rounded-full border border-blue-900 bg-blue-900 text-white font-medium transition">ทั้งหมด</button>
+      <button data-filter="academic" class="px-5 py-2 rounded-full border border-blue-900 bg-white text-blue-900 font-medium transition">วิชาการ</button>
+      <button data-filter="creative" class="px-5 py-2 rounded-full border border-blue-900 bg-white text-blue-900 font-medium transition">กิจกรรม/สร้างสรรค์</button>
+    </div>
+  </section>
+
+  <!-- ===== GRID ผลงาน ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <article data-category="academic" data-title="แอปพลิเคชันคัดแยกขยะ" data-tag="วิชาการ · 2568" data-desc="พัฒนาแอปพลิเคชันบนเว็บที่ช่วยให้นักเรียนค้นหาวิธีคัดแยกขยะแต่ละประเภทได้ทันทีด้วยการค้นหาและแสดงภาพประกอบ ใช้ HTML, CSS, JavaScript และ Firebase ทดลองใช้จริงกับนักเรียนกว่า 300 คน พบว่าการคัดแยกขยะถูกต้องเพิ่มขึ้นร้อยละ 40" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันคัดแยกขยะ" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">วิชาการ</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">แอปพลิเคชันคัดแยกขยะ</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">แอปช่วยแนะนำวิธีคัดแยกขยะในโรงเรียน</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+
+    <article data-category="academic" data-title="ชุดทดลองตรวจคุณภาพน้ำ" data-tag="วิชาการ · 2568" data-desc="โครงงานวิทยาศาสตร์ออกแบบชุดทดลองราคาประหยัดสำหรับตรวจค่า pH และความขุ่นของน้ำในชุมชน ใช้เซนเซอร์ร่วมกับไมโครคอนโทรลเลอร์ ได้รับรางวัลชนะเลิศระดับเขตพื้นที่การศึกษา" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="ชุดทดลองตรวจคุณภาพน้ำ" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">วิชาการ</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">ชุดทดลองตรวจคุณภาพน้ำ</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">ตรวจ pH และความขุ่นของน้ำด้วยต้นทุนต่ำ</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+
+    <article data-category="creative" data-title="ชุดงานออกแบบโปสเตอร์รณรงค์" data-tag="กิจกรรม/สร้างสรรค์ · 2567" data-desc="ออกแบบโปสเตอร์ชุด 5 ชิ้นเพื่อรณรงค์ลดการใช้พลาสติกในโรงเรียน ใช้ Canva และ Figma ติดตั้งทั่วโรงเรียนและเผยแพร่ทางโซเชียลมีเดียของโรงเรียน" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="ชุดงานออกแบบโปสเตอร์" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">ชุดงานออกแบบโปสเตอร์รณรงค์</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">โปสเตอร์รณรงค์ลดพลาสติกในโรงเรียน</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+
+    <article data-category="academic" data-title="แดชบอร์ดวิเคราะห์ข้อมูลผลสอบ" data-tag="วิชาการ · 2567" data-desc="สร้างแดชบอร์ดแสดงสถิติผลการเรียนของห้องเรียนด้วย Python (Pandas) และ Chart.js เพื่อช่วยครูวิเคราะห์จุดที่นักเรียนควรเสริม โดยไม่เปิดเผยข้อมูลส่วนบุคคล" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="แดชบอร์ดวิเคราะห์ข้อมูล" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">วิชาการ</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">แดชบอร์ดวิเคราะห์ข้อมูลผลสอบ</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">แสดงสถิติผลการเรียนเป็นกราฟเข้าใจง่าย</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+
+    <article data-category="creative" data-title="โครงการจิตอาสาสอนน้อง" data-tag="กิจกรรม/สร้างสรรค์ · 2567" data-desc="ริเริ่มโครงการสอนพิเศษฟรีให้นักเรียนระดับประถมในชุมชน วิชาคณิตศาสตร์และภาษาอังกฤษ ทุกสัปดาห์ รวม 40 ชั่วโมง มีอาสาสมัครเข้าร่วม 12 คน" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="โครงการจิตอาสาสอนน้อง" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">โครงการจิตอาสาสอนน้อง</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">สอนพิเศษฟรีให้เด็กในชุมชน</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+
+    <article data-category="academic" data-title="หุ่นยนต์เก็บขยะอัตโนมัติ" data-tag="วิชาการ · 2566" data-desc="ออกแบบและสร้างหุ่นยนต์ต้นแบบที่ตรวจจับและเก็บขยะขนาดเล็กด้วยเซนเซอร์อัลตราโซนิก ควบคุมด้วย Arduino เข้าร่วมการแข่งขันหุ่นยนต์ระดับจังหวัด" class="bg-white rounded-2xl shadow overflow-hidden flex flex-col">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="หุ่นยนต์เก็บขยะอัตโนมัติ" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-amber-600">วิชาการ</span>
+        <h3 class="font-bold text-lg text-blue-950 mt-1">หุ่นยนต์เก็บขยะอัตโนมัติ</h3>
+        <p class="text-sm text-slate-600 mt-2 flex-1">หุ่นยนต์ต้นแบบควบคุมด้วย Arduino</p>
+        <button data-modal class="mt-4 px-4 py-2 rounded-full bg-blue-900 text-white text-sm hover:bg-blue-800">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== MODAL ===== -->
+  <div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative">
+      <button data-close class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white text-xl leading-none" aria-label="ปิด">×</button>
+      <!-- รูปขนาดใหญ่ใน Modal จะดึงจากรูปของการ์ดโดยอัตโนมัติ (ไม่ต้องแก้ตรงนี้) -->
+      <img id="modal-img" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+      <div class="p-6">
+        <p id="modal-tag" class="text-sm text-amber-600 font-medium"></p>
+        <h2 id="modal-title" class="text-2xl font-bold text-blue-950 mt-1 mb-3"></h2>
+        <p id="modal-desc" class="text-slate-700 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-blue-950 text-blue-200 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 พิมพ์ชนก ใจดี · Student Portfolio</p>
+      <ul class="flex gap-5">
+        <li><a href="index.html" class="hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="hover:text-white">ประวัติ</a></li>
+        <li><a href="projects.html" class="hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="hover:text-white">กิจกรรม</a></li>
+        <li><a href="contact.html" class="hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

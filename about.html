@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio กุลวัฒน์ ประวิทย์สิทธิกุล</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-blue-950/95 backdrop-blur shadow">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-white font-bold text-lg">Pimchanok<span class="text-amber-400">.</span>Portfolio</a>
+      <button id="menu-btn" class="md:hidden text-white text-2xl" aria-label="เมนู">☰</button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-blue-950 md:bg-transparent p-4 md:p-0 gap-1 md:gap-8">
+        <li><a href="index.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="block py-2 text-sm font-medium border-b-2 text-amber-400 border-amber-400">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">กิจกรรมและเกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== หัวข้อหน้า ===== -->
+  <section class="bg-blue-900 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ประวัติส่วนตัว</h1>
+    <p class="text-blue-200 mt-2">About Me</p>
+  </section>
+
+  <!-- ===== ประวัติ ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10 items-start">
+    <div class="md:col-span-2 space-y-4">
+      <!-- เปลี่ยนเป็นรูปภาพของคุณ: images/about-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="รูปถ่ายนักเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg">
+      <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน: images/about-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-video object-cover rounded-2xl shadow">
+    </div>
+
+    <div class="md:col-span-3 space-y-8">
+      <div>
+        <h2 class="text-2xl font-bold text-blue-950 mb-3">ข้อมูลส่วนตัว</h2>
+        <dl class="grid grid-cols-3 gap-y-2 text-sm bg-white rounded-xl shadow p-5">
+          <dt class="text-slate-500">ชื่อ-นามสกุล</dt><dd class="col-span-2 font-medium">นางสาวพิมพ์ชนก ใจดี</dd>
+          <dt class="text-slate-500">ชื่อเล่น</dt><dd class="col-span-2 font-medium">พิม</dd>
+          <dt class="text-slate-500">วันเกิด</dt><dd class="col-span-2 font-medium">15 มีนาคม 2551</dd>
+          <dt class="text-slate-500">คณะที่สนใจ</dt><dd class="col-span-2 font-medium">วิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</dd>
+        </dl>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-blue-950 mb-3">ข้อมูลการศึกษา</h2>
+        <ul class="space-y-3">
+          <li class="bg-white rounded-xl shadow p-5 flex justify-between items-center">
+            <div>
+              <p class="font-bold">โรงเรียนสาธิตตัวอย่างวิทยา</p>
+              <p class="text-sm text-slate-600">ม.4 – ม.6 · แผนการเรียนวิทย์-คณิต</p>
+            </div>
+            <div class="text-right">
+              <p class="text-xs text-slate-500">GPAX</p>
+              <p class="text-3xl font-bold text-amber-500">3.85</p>
+            </div>
+          </li>
+          <li class="bg-white rounded-xl shadow p-5">
+            <p class="font-bold">โรงเรียนมัธยมต้นตัวอย่าง</p>
+            <p class="text-sm text-slate-600">ม.1 – ม.3 · GPA 3.92</p>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-blue-950 mb-3">Statement of Purpose</h2>
+        <div class="bg-white rounded-xl shadow p-6 border-l-4 border-amber-400 space-y-3 text-slate-700 leading-relaxed">
+          <p>ฉันเริ่มสนใจการเขียนโปรแกรมตั้งแต่ ม.2 จากการลองสร้างเกมง่ายๆ และพบว่าโค้ดไม่ใช่แค่ตัวอักษร แต่เป็นเครื่องมือแก้ปัญหาได้จริง</p>
+          <p>เมื่อโรงเรียนประสบปัญหาการคัดแยกขยะ ฉันจึงพัฒนาแอปพลิเคชันขึ้นมา และได้เรียนรู้การทำงานเป็นทีม การรับฟังผู้ใช้ และการแก้ไขงานซ้ำๆ</p>
+          <p>ฉันเลือกศึกษาวิศวกรรมคอมพิวเตอร์ เพื่อต่อยอดความรู้ไปสร้างนวัตกรรมที่ช่วยให้ชีวิตผู้คนดีขึ้น</p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-blue-950 mb-3">ทักษะความสามารถ</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">💻</div><p class="font-medium text-sm">เขียนโปรแกรม (Python, JS)</p></div>
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">🎨</div><p class="font-medium text-sm">ออกแบบกราฟิก</p></div>
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">🔬</div><p class="font-medium text-sm">ทดลองวิทยาศาสตร์</p></div>
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">🗣️</div><p class="font-medium text-sm">นำเสนอผลงาน</p></div>
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">🤝</div><p class="font-medium text-sm">ทำงานเป็นทีม</p></div>
+          <div class="bg-white rounded-xl shadow p-4 text-center"><div class="text-3xl mb-1">🌐</div><p class="font-medium text-sm">ภาษาอังกฤษ (IELTS 6.5)</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-blue-950 text-blue-200 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 พิมพ์ชนก ใจดี · Student Portfolio</p>
+      <ul class="flex gap-5">
+        <li><a href="index.html" class="hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="hover:text-white">ประวัติ</a></li>
+        <li><a href="projects.html" class="hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="hover:text-white">กิจกรรม</a></li>
+        <li><a href="contact.html" class="hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

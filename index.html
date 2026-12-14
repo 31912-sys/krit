@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก | Portfolio กุลวัฒน์ ประวิทย์สืทธิกุล</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-blue-950/95 backdrop-blur shadow">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-white font-bold text-lg">Pimchanok<span class="text-amber-400">.</span>Portfolio</a>
+      <button id="menu-btn" class="md:hidden text-white text-2xl" aria-label="เมนู">☰</button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-blue-950 md:bg-transparent p-4 md:p-0 gap-1 md:gap-8">
+        <li><a href="index.html" class="block py-2 text-sm font-medium border-b-2 text-amber-400 border-amber-400">หน้าแรก</a></li>
+        <li><a href="about.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">กิจกรรมและเกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block py-2 text-sm font-medium border-b-2 border-transparent text-blue-100 hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-amber-400 font-medium mb-2">Student Portfolio · TCAS รอบ 1</p>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">สวัสดีครับ ผมกุลวัฒน์ ประวิทย์สิทธิกุล&nbsp;</h1>
+        <p class="text-blue-100 mb-1">นักเรียนชั้น ม.6 โรงเรียนสาธิตตัวอย่างวิทยา</p>
+        <p class="text-blue-100 mb-6">เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p>
+        <p class="text-blue-200 mb-8 max-w-lg">หลงใหลในการใช้เทคโนโลยีแก้ปัญหาใกล้ตัว รักการเรียนรู้ และพร้อมพัฒนาตนเองเพื่อสร้างประโยชน์ให้สังคม</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="projects.html" class="px-6 py-3 rounded-full bg-amber-400 text-blue-950 font-bold hover:bg-amber-300 transition">ดูผลงานของฉัน</a>
+          <a href="contact.html" class="px-6 py-3 rounded-full border border-white/60 hover:bg-white hover:text-blue-950 transition">ติดต่อฉัน</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+        <img src="image/IMG_8492.PNG" alt="รูปโปรไฟล์นักเรียน" class="w-72 h-72 md:w-96 md:h-96 object-cover rounded-full border-8 border-white/20 shadow-2xl">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ผลงานเด่น ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex items-end justify-between mb-8">
+      <div>
+        <p class="text-amber-600 font-medium">Featured Work</p>
+        <h2 class="text-3xl font-bold text-blue-950">ผลงานเด่น</h2>
+      </div>
+      <a href="projects.html" class="text-blue-900 font-medium hover:underline">ดูทั้งหมด →</a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 1: images/featured-1.jpg -->
+        <img src="image/1.jpg" alt="ผลงานเด่น 1" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <h3 class="font-bold text-lg text-blue-950">แอปพลิเคชันคัดแยกขยะ</h3>
+          <p class="text-sm text-slate-600 mt-2">แอปช่วยแนะนำวิธีคัดแยกขยะในโรงเรียน ใช้งานจริงโดยนักเรียนกว่า 300 คน</p>
+        </div>
+      </article>
+      <article class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 2: images/featured-2.jpg -->
+        <img src="image/2.jpg" alt="ผลงานเด่น 2" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <h3 class="font-bold text-lg text-blue-950">โครงงานวิทยาศาสตร์ตรวจคุณภาพน้ำ</h3>
+          <p class="text-sm text-slate-600 mt-2">ชุดทดลองราคาประหยัดตรวจคุณภาพน้ำในชุมชน ได้รางวัลระดับเขตพื้นที่</p>
+        </div>
+      </article>
+      <article class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 3: images/featured-3.jpg -->
+        <img src="image/3.JPG" alt="ผลงานเด่น 3" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <h3 class="font-bold text-lg text-blue-950">ชุดงานออกแบบโปสเตอร์รณรงค์</h3>
+          <p class="text-sm text-slate-600 mt-2">งานออกแบบกราฟิกเพื่อรณรงค์ลดการใช้พลาสติกในโรงเรียน</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-blue-950 text-blue-200 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 พิมพ์ชนก ใจดี · Student Portfolio</p>
+      <ul class="flex gap-5">
+        <li><a href="index.html" class="hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="hover:text-white">ประวัติ</a></li>
+        <li><a href="projects.html" class="hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="hover:text-white">กิจกรรม</a></li>
+        <li><a href="contact.html" class="hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
